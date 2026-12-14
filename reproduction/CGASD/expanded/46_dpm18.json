@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173146,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, natural light photograph",
+  "seconds": 1.8562976999673992,
+  "denoise_s": 1.725006700027734,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

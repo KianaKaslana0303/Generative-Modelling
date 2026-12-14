@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173140,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, impressionist oil painting",
+  "seconds": 2.0039184000343084,
+  "denoise_s": 1.8736589999170974,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

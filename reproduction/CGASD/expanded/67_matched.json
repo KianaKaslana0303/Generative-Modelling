@@ -1,0 +1,84 @@
+{
+  "method": "matched",
+  "seed": 173167,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, colorful vector illustration",
+  "seconds": 1.828656200086698,
+  "denoise_s": 1.6993504000129178,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.15525466203689575,
+      "clean": 0.5454769134521484,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.21767966449260712,
+      "clean": 0.44723883271217346,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 13,
+      "noise": 0.19812117516994476,
+      "clean": 0.33371224999427795,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.21089114248752594,
+      "clean": 0.2599373459815979,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.14302781224250793,
+      "clean": 0.1502790004014969,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.1512242704629898,
+      "clean": 0.12273092567920685,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 23,
+      "noise": 0.19916865229606628,
+      "clean": 0.10204747319221497,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.18181811273097992,
+      "clean": 0.06356196850538254,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.1282481849193573,
+      "clean": 0.03402993455529213,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173117,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, miniature diorama",
+  "seconds": 1.8718832000158727,
+  "denoise_s": 1.7486743000335991,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

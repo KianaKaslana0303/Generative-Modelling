@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173103,
+  "prompt": "a tiny robot watering a cactus in a blue pot, colorful vector illustration",
+  "seconds": 1.8079112999839708,
+  "denoise_s": 1.6797450999729335,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173163,
+  "prompt": "a tiny robot watering a cactus in a blue pot, vintage travel poster",
+  "seconds": 1.9019676999887452,
+  "denoise_s": 1.7668810000177473,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

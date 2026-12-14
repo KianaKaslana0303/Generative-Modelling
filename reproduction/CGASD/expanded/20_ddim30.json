@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173120,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, cinematic photograph at dusk",
+  "seconds": 2.8460909998975694,
+  "denoise_s": 2.7223397000925615,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

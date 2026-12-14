@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173132,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, black and white film photograph",
+  "seconds": 1.7325815000804141,
+  "denoise_s": 1.604313199990429,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

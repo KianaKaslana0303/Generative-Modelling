@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173165,
+  "prompt": "a white castle above a sea of clouds, watercolor on textured paper",
+  "seconds": 1.8270666999742389,
+  "denoise_s": 1.699480399955064,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

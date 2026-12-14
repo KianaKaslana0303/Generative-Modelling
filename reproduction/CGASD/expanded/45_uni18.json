@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173145,
+  "prompt": "a white castle above a sea of clouds, vintage travel poster",
+  "seconds": 1.921649899915792,
+  "denoise_s": 1.7904682999942452,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

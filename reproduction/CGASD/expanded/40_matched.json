@@ -1,0 +1,76 @@
+{
+  "method": "matched",
+  "seed": 173140,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, impressionist oil painting",
+  "seconds": 1.8635885000694543,
+  "denoise_s": 1.7277022000635043,
+  "peak_MiB": 2678.36767578125,
+  "calls": 17,
+  "work": 17,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.06346002221107483,
+      "clean": 0.33692556619644165,
+      "gap": 1,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 11,
+      "noise": 0.13331396877765656,
+      "clean": 0.3896953761577606,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.12403872609138489,
+      "clean": 0.2729322910308838,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.11413461714982986,
+      "clean": 0.17634423077106476,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.0826275497674942,
+      "clean": 0.10933087766170502,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.08523981273174286,
+      "clean": 0.09363231062889099,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 25,
+      "noise": 0.11443021148443222,
+      "clean": 0.08433892577886581,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.21309894323349,
+      "clean": 0.07189975678920746,
+      "gap": 3,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

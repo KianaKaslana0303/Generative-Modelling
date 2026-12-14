@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173100,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, natural light photograph",
+  "seconds": 1.8265980000142008,
+  "denoise_s": 1.7004584000678733,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

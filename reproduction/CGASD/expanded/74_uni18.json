@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173174,
+  "prompt": "a train emerging from a tunnel in a snowy valley, watercolor on textured paper",
+  "seconds": 1.859248600085266,
+  "denoise_s": 1.7315412000752985,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

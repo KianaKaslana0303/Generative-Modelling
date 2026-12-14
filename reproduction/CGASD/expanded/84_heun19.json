@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173184,
+  "prompt": "a train emerging from a tunnel in a snowy valley, cinematic photograph at dusk",
+  "seconds": 1.823415599996224,
+  "denoise_s": 1.6882858000462875,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

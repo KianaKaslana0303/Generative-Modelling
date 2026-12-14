@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173184,
+  "prompt": "a train emerging from a tunnel in a snowy valley, cinematic photograph at dusk",
+  "seconds": 1.7275510999606922,
+  "denoise_s": 1.6073209000751376,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

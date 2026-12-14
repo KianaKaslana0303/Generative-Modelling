@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173101,
+  "prompt": "a snow leopard resting on a rocky ledge, watercolor on textured paper",
+  "seconds": 2.8368225999874994,
+  "denoise_s": 2.711465899948962,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

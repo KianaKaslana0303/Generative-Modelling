@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173141,
+  "prompt": "a snow leopard resting on a rocky ledge, black and white film photograph",
+  "seconds": 1.8400371000170708,
+  "denoise_s": 1.7116224999772385,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

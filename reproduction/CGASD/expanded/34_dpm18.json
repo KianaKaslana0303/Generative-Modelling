@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173134,
+  "prompt": "a train emerging from a tunnel in a snowy valley, paper cutout art",
+  "seconds": 1.7291715000756085,
+  "denoise_s": 1.6061644000001252,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

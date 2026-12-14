@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173150,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, black and white film photograph",
+  "seconds": 1.7360242999857292,
+  "denoise_s": 1.6151904999278486,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

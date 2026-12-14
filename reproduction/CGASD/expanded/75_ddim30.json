@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173175,
+  "prompt": "a white castle above a sea of clouds, cinematic photograph at dusk",
+  "seconds": 2.853197899996303,
+  "denoise_s": 2.730779500096105,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

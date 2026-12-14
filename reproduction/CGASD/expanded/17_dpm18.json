@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173117,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, miniature diorama",
+  "seconds": 1.8018838000716642,
+  "denoise_s": 1.6777986999368295,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

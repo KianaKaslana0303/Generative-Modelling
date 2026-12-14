@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173160,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, detailed graphite drawing",
+  "seconds": 1.8126595000503585,
+  "denoise_s": 1.6857331999344751,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

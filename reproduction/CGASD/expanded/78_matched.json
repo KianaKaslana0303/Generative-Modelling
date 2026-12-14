@@ -1,0 +1,100 @@
+{
+  "method": "matched",
+  "seed": 173178,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, black and white film photograph",
+  "seconds": 1.982038899906911,
+  "denoise_s": 1.8566341999685392,
+  "peak_MiB": 2678.36767578125,
+  "calls": 20,
+  "work": 20,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.06846080720424652,
+      "clean": 0.4293813109397888,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.16943193972110748,
+      "clean": 0.770501434803009,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 12,
+      "noise": 0.27320972084999084,
+      "clean": 0.7698254585266113,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.2926684021949768,
+      "clean": 0.5682328343391418,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.2191266566514969,
+      "clean": 0.34638166427612305,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.16898271441459656,
+      "clean": 0.2387615591287613,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.14306968450546265,
+      "clean": 0.17307153344154358,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.14261099696159363,
+      "clean": 0.1280411183834076,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 24,
+      "noise": 0.11455732583999634,
+      "clean": 0.08809786289930344,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.12289931625127792,
+      "clean": 0.06741081923246384,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.1574949026107788,
+      "clean": 0.054565757513046265,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

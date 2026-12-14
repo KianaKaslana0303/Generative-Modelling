@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173111,
+  "prompt": "a snow leopard resting on a rocky ledge, cinematic photograph at dusk",
+  "seconds": 2.88021720002871,
+  "denoise_s": 2.7558407000033185,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

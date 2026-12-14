@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173164,
+  "prompt": "a train emerging from a tunnel in a snowy valley, natural light photograph",
+  "seconds": 1.8255901000229642,
+  "denoise_s": 1.6977136000059545,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

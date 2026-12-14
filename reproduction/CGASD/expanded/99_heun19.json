@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173199,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, miniature diorama",
+  "seconds": 1.9549122999887913,
+  "denoise_s": 1.8095235999207944,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

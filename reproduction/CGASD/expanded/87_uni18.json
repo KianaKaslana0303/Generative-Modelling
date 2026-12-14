@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173187,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, black and white film photograph",
+  "seconds": 1.7491499000461772,
+  "denoise_s": 1.6270680000307038,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

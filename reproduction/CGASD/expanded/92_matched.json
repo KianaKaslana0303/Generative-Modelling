@@ -1,0 +1,92 @@
+{
+  "method": "matched",
+  "seed": 173192,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, watercolor on textured paper",
+  "seconds": 1.831147100077942,
+  "denoise_s": 1.7098059999989346,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.05572769418358803,
+      "clean": 0.39429378509521484,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.08036991208791733,
+      "clean": 0.39273348450660706,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 12,
+      "noise": 0.10103558003902435,
+      "clean": 0.3633926808834076,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 15,
+      "noise": 0.16745080053806305,
+      "clean": 0.355364590883255,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.13973283767700195,
+      "clean": 0.24537323415279388,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.15944799780845642,
+      "clean": 0.1980886310338974,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 21,
+      "noise": 0.13736741244792938,
+      "clean": 0.13280095160007477,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 24,
+      "noise": 0.18751980364322662,
+      "clean": 0.12946590781211853,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.13914580643177032,
+      "clean": 0.0701836347579956,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.19105227291584015,
+      "clean": 0.055544089525938034,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

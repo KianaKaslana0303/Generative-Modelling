@@ -1,0 +1,92 @@
+{
+  "method": "matched",
+  "seed": 173188,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, detailed graphite drawing",
+  "seconds": 1.8438914000289515,
+  "denoise_s": 1.7219908999977633,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.08724170178174973,
+      "clean": 0.6139299273490906,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.19040687382221222,
+      "clean": 0.7577657699584961,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 12,
+      "noise": 0.17636825144290924,
+      "clean": 0.6649892926216125,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 15,
+      "noise": 0.2545143961906433,
+      "clean": 0.564509391784668,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.1790408343076706,
+      "clean": 0.32047414779663086,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.10787307471036911,
+      "clean": 0.16600126028060913,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 21,
+      "noise": 0.09651478379964828,
+      "clean": 0.1400366723537445,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 24,
+      "noise": 0.17939914762973785,
+      "clean": 0.15853877365589142,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.1495518982410431,
+      "clean": 0.08560673147439957,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.1406402587890625,
+      "clean": 0.05656673386693001,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

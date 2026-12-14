@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173112,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, colorful vector illustration",
+  "seconds": 1.75429820001591,
+  "denoise_s": 1.6319987999740988,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173179,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, detailed graphite drawing",
+  "seconds": 2.8976366999559104,
+  "denoise_s": 2.770327999955043,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

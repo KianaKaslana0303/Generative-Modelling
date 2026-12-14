@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173197,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, detailed graphite drawing",
+  "seconds": 2.1243721999926493,
+  "denoise_s": 1.9847627999261022,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

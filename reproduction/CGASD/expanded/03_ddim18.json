@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173103,
+  "prompt": "a tiny robot watering a cactus in a blue pot, colorful vector illustration",
+  "seconds": 1.8576871999539435,
+  "denoise_s": 1.7283699000254273,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

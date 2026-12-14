@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173115,
+  "prompt": "a white castle above a sea of clouds, detailed graphite drawing",
+  "seconds": 2.8835657999152318,
+  "denoise_s": 2.7568048000102863,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

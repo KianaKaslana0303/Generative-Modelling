@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173131,
+  "prompt": "a snow leopard resting on a rocky ledge, impressionist oil painting",
+  "seconds": 1.8059456000337377,
+  "denoise_s": 1.679004600038752,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

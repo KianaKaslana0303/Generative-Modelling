@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173118,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, vintage travel poster",
+  "seconds": 1.7872943999245763,
+  "denoise_s": 1.6644094999646768,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

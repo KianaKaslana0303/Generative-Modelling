@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173135,
+  "prompt": "a white castle above a sea of clouds, miniature diorama",
+  "seconds": 2.846267999964766,
+  "denoise_s": 2.7197301000123844,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173151,
+  "prompt": "a snow leopard resting on a rocky ledge, detailed graphite drawing",
+  "seconds": 1.8549419000046328,
+  "denoise_s": 1.7278246999485418,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

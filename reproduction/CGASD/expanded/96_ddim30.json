@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173196,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, black and white film photograph",
+  "seconds": 3.8135941999498755,
+  "denoise_s": 3.635517500108108,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

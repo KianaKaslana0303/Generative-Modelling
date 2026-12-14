@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173128,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, natural light photograph",
+  "seconds": 1.874150599935092,
+  "denoise_s": 1.7497773999348283,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

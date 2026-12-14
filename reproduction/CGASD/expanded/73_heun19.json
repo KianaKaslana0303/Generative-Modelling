@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173173,
+  "prompt": "a tiny robot watering a cactus in a blue pot, natural light photograph",
+  "seconds": 2.0003934999695048,
+  "denoise_s": 1.8660721000051126,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

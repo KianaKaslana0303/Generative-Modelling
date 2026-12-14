@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173171,
+  "prompt": "a snow leopard resting on a rocky ledge, miniature diorama",
+  "seconds": 1.8568012999603525,
+  "denoise_s": 1.7291538000572473,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173194,
+  "prompt": "a train emerging from a tunnel in a snowy valley, colorful vector illustration",
+  "seconds": 1.7893480999628082,
+  "denoise_s": 1.6692829999374226,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173141,
+  "prompt": "a snow leopard resting on a rocky ledge, black and white film photograph",
+  "seconds": 1.7500112999696285,
+  "denoise_s": 1.6279806999955326,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

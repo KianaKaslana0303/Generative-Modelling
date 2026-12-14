@@ -1,0 +1,76 @@
+{
+  "method": "matched",
+  "seed": 173186,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, impressionist oil painting",
+  "seconds": 1.6985044999746606,
+  "denoise_s": 1.5716653999406844,
+  "peak_MiB": 2678.36767578125,
+  "calls": 17,
+  "work": 17,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.04029635712504387,
+      "clean": 0.25177618861198425,
+      "gap": 1,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 11,
+      "noise": 0.08347541093826294,
+      "clean": 0.33169546723365784,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.11001253128051758,
+      "clean": 0.28086015582084656,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.10137202590703964,
+      "clean": 0.17144553363323212,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.053011856973171234,
+      "clean": 0.08889911323785782,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.08447075635194778,
+      "clean": 0.10043561458587646,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 25,
+      "noise": 0.11237433552742004,
+      "clean": 0.0858374759554863,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.23445828258991241,
+      "clean": 0.08080842345952988,
+      "gap": 3,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

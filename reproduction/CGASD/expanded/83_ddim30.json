@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173183,
+  "prompt": "a tiny robot watering a cactus in a blue pot, watercolor on textured paper",
+  "seconds": 2.7632921000476927,
+  "denoise_s": 2.643839900032617,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

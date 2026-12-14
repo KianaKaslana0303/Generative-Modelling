@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173169,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, black and white film photograph",
+  "seconds": 1.8422586000524461,
+  "denoise_s": 1.709366500028409,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

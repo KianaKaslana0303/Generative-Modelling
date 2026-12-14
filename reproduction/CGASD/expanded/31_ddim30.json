@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173131,
+  "prompt": "a snow leopard resting on a rocky ledge, impressionist oil painting",
+  "seconds": 2.9113087999867275,
+  "denoise_s": 2.784963099984452,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

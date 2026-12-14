@@ -1,0 +1,84 @@
+{
+  "method": "matched",
+  "seed": 173129,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, watercolor on textured paper",
+  "seconds": 1.7592049000086263,
+  "denoise_s": 1.6359487000154331,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.10462098568677902,
+      "clean": 0.5281090140342712,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.12279301136732101,
+      "clean": 0.4219619333744049,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 13,
+      "noise": 0.18305115401744843,
+      "clean": 0.512429416179657,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.22382885217666626,
+      "clean": 0.35368454456329346,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.11400985717773438,
+      "clean": 0.15946872532367706,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.09035110473632812,
+      "clean": 0.1078912615776062,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 23,
+      "noise": 0.1287984848022461,
+      "clean": 0.10429038852453232,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.1447073370218277,
+      "clean": 0.07946620881557465,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.16331741213798523,
+      "clean": 0.051366161555051804,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

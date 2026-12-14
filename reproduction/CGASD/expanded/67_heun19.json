@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173167,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, colorful vector illustration",
+  "seconds": 1.8861635000212118,
+  "denoise_s": 1.7596929999999702,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

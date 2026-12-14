@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173184,
+  "prompt": "a train emerging from a tunnel in a snowy valley, cinematic photograph at dusk",
+  "seconds": 1.7813663000706583,
+  "denoise_s": 1.6574838999658823,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

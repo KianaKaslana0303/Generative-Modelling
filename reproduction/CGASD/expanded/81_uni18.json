@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173181,
+  "prompt": "a snow leopard resting on a rocky ledge, vintage travel poster",
+  "seconds": 1.7486650999635458,
+  "denoise_s": 1.6114176000701264,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

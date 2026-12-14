@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173193,
+  "prompt": "a tiny robot watering a cactus in a blue pot, cinematic photograph at dusk",
+  "seconds": 1.7623400000156835,
+  "denoise_s": 1.6373049999820068,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

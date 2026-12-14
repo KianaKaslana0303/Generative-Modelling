@@ -1,0 +1,92 @@
+{
+  "method": "matched",
+  "seed": 173122,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, impressionist oil painting",
+  "seconds": 1.8558441000059247,
+  "denoise_s": 1.7309495999943465,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.026642151176929474,
+      "clean": 0.22084437310695648,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.054997291415929794,
+      "clean": 0.40940481424331665,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 12,
+      "noise": 0.10306613892316818,
+      "clean": 0.36224696040153503,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 15,
+      "noise": 0.12348813563585281,
+      "clean": 0.32257509231567383,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.1660069227218628,
+      "clean": 0.34586551785469055,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.23370543122291565,
+      "clean": 0.3158799111843109,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 21,
+      "noise": 0.22139142453670502,
+      "clean": 0.20478925108909607,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 24,
+      "noise": 0.21698933839797974,
+      "clean": 0.13857272267341614,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.13971440494060516,
+      "clean": 0.07642767578363419,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.184312641620636,
+      "clean": 0.058820225298404694,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

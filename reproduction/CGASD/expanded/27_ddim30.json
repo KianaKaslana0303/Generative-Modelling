@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173127,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, vintage travel poster",
+  "seconds": 3.0637135000433773,
+  "denoise_s": 2.9353584999917075,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

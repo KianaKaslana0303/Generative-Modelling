@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173115,
+  "prompt": "a white castle above a sea of clouds, detailed graphite drawing",
+  "seconds": 1.8745876000029966,
+  "denoise_s": 1.7506445000180975,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

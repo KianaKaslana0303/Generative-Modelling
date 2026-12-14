@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173181,
+  "prompt": "a snow leopard resting on a rocky ledge, vintage travel poster",
+  "seconds": 2.8963413999881595,
+  "denoise_s": 2.769574400037527,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

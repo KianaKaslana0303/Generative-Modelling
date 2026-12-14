@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173188,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, detailed graphite drawing",
+  "seconds": 2.8238689000718296,
+  "denoise_s": 2.7012068000622094,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

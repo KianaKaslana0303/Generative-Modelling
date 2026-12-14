@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173104,
+  "prompt": "a train emerging from a tunnel in a snowy valley, impressionist oil painting",
+  "seconds": 2.8905037998920307,
+  "denoise_s": 2.7678369000786915,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

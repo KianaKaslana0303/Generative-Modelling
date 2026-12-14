@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173129,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, watercolor on textured paper",
+  "seconds": 1.8146322999382392,
+  "denoise_s": 1.6881393999792635,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

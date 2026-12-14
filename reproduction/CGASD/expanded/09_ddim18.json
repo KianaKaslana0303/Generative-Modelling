@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173109,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, vintage travel poster",
+  "seconds": 1.7623375999974087,
+  "denoise_s": 1.6366412000497803,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

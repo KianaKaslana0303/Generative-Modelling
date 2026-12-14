@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173109,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, vintage travel poster",
+  "seconds": 1.7779661000240594,
+  "denoise_s": 1.6534012000774965,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

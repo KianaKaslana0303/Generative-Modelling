@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173199,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, miniature diorama",
+  "seconds": 1.9614704999839887,
+  "denoise_s": 1.8331938000628725,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

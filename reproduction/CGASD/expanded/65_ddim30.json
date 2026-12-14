@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173165,
+  "prompt": "a white castle above a sea of clouds, watercolor on textured paper",
+  "seconds": 2.8920470000011846,
+  "denoise_s": 2.7673620999557897,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173119,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, natural light photograph",
+  "seconds": 1.9023273000493646,
+  "denoise_s": 1.7764310999773443,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

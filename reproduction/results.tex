@@ -1,0 +1,97 @@
+\section{实验}\subhead{4.1\quad 实验设置与主要结果}
+\begingroup\linespread{1.09}\selectfont\term{输入与计时}将独木舟、雪豹、市场等 10 个主体与摄影、水彩、剪纸等 10 种风格交叉组合，每格一个种子（173100 至 173199）。同一格的各方法使用相同初始噪声。模型为 SD 1.5，分辨率 $512\times512$，引导强度 7.5。网络采用 FP16，潜变量更新采用 FP32。单张 RTX 5060 上使用 PyTorch 2.8.0 和 Diffusers 0.35.1，预热后逐格轮换九种配置的执行顺序。每次从文本编码计至 VAE 解码完成，在计时边界同步 GPU，排除加载、写盘和评分。条件与无条件分支合并为一次前向，计作一次网络评估（NFE）。
+ 
+\term{基线}DDIM 18 直接减步。DPM-Solver++ 2M 采用数据预测与二阶多步更新，首步用一阶启动。二者按训练时刻均匀取点。UniPC [6] 使用二阶 BH2 与 linspace 网格，可复用本次预测校正上一段。EDM 风格 Heun 在 $r^{1/7}$ 上等距取 10 个点，映射至最近训练时刻，前九段各用两次前向，末段用 Euler 到零，共 19 次。该对照保留原模型权重，差异同时来自积分公式与网格。
+ 
+\term{指标}LPIPS [7] 采用 SqueezeNet，SSIM 和 PSNR 在 RGB 空间计算，三者都以同一个种子的 DDIM 30 为参考。CLIP [8] 取 ViT-B/32 图文嵌入的余弦相似度，独立于参考图。加速比为参考平均耗时除以各方法平均耗时。
+ 
+\capline{表 1\quad 100 组配对样本的均值。时间单位为秒，PSNR 单位为 dB。}
+\begin{center}\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrr}\toprule
+方法 & NFE & 时间$\downarrow$ & 加速比$\uparrow$ & LPIPS$\downarrow$ & SSIM$\uparrow$ & PSNR$\uparrow$ & CLIP$\uparrow$\\\midrule
+\tableinput mainrows.tex 
+\bottomrule\end{tabular}
+\end{center}
+\term{速度与保真度}CG-ASD 比 DDIM 18 平均多用 0.053 秒，LPIPS 降低 54.6\%，配对均值差为 $-0.0516$，95\% 区间为 $[-0.0624,-0.0408]$。Heun 与 CG-ASD 的平均耗时仅差 5 毫秒，前者 CLIP 最高，但相对参考图的偏差也最大。高阶方法的结果同时受求解公式与网格影响。
+
+\term{补充指标}PickScore v1 [9] 根据人类偏好数据训练，报告归一化图文嵌入的点积乘以模型学习的尺度，取 softmax 前的分数。BRISQUE [10] 依据自然图像统计衡量失真，对插画等风格需谨慎解释。二者均不使用 DDIM 参考图。DINOv2 ViT-S/14 [11] 则计算与参考图的末层 CLS 向量余弦相似度，补充衡量视觉内容的保留程度。
+
+\capline{表 2\quad 前三列指标取 100 组均值，末列为生成期间 PyTorch 已分配显存的最大值。}
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+方法 & PickScore$\uparrow$ & BRISQUE$\downarrow$ & DINOv2$\uparrow$ & 峰值显存（MiB）\\\midrule
+\tableinput quality.tex 
+\bottomrule\end{tabular}
+\end{center}
+\input{interpretation.tex}
+\par\endgroup
+\newpage
+\subhead{4.2\quad 等预算消融与敏感性分析}
+\term{固定网格对照}若一张图的自适应轨迹用了 $K$ 次前向，扣除开头八次和结尾两次，中段还有 $K-10$ 个区间。固定策略读取前一轮记录的 $K$，本轮逐图核验一致。给定该预算，预先排定调用位置
+\begin{equation}
+i_j=\operatorname{round}\!\left(8+\frac{20j}{K-10}\right),\qquad j=0,\ldots,K-10 .
+\end{equation}
+固定策略只读取原实验记录的预算，保留式 (5) 至 (7) 的外推和校正，忽略风险分数。它在不同图上可以用不同的 $K$，在单张图内不根据内容改变网格。当 $K=20$ 时，中段恒走两步。该对照使用先验预算，不计获取预算的耗时。两者在中段起始位置的跨度上限也可能不同，故比较的是整套选点规则。
+
+\capline{表 3\quad 选点规则与风险系数消融。系数 $\gamma$ 将式 (9) 的 $q_i$ 替换为 $\gamma q_i$。}
+\begin{center}\small
+\begin{tabular}{lrrrrr}\toprule
+配置 & NFE & 秒/图 & 平均 LPIPS & LPIPS 中位数 & 第 90 百分位\\\midrule
+\tableinput abrows.tex 
+\bottomrule\end{tabular}
+\end{center}
+\term{逐图差值}记 $\Delta_k$ 为第 $k$ 组 CG-ASD 的 LPIPS 减去固定策略的 LPIPS。两种方法在 100 组中的调用次数均逐一相等。\pairfinding
+
+\begin{center}\includegraphics[width=.98\linewidth]{trade.pdf}\end{center}
+\capline{图 1\quad 左图越靠左下越好，折线仅连接三个风险系数。右图对角线下方表示自适应更接近参考图。\\左图编号 1 至 5 依次为 DDIM 18、DPM++、UniPC、Heun、CG-ASD，6 至 8 为固定网格、$\gamma=0.75$、$\gamma=1.25$。}
+\term{预算选择}\budgetfinding
+
+\term{敏感性分析}每次剔除一个主体或一种风格，保留其余 90 对样本。十次剔除主体后的 LPIPS 平均差介于 $-0.00542$ 与 $-0.00437$ 之间，十次剔除风格后的范围为 $[-0.00574,-0.00407]$。差值方向未因删除任一类别而改变。
+\term{不确定性}95\% 置信区间按 100 个配对差值的均值加减 $t_{0.975,99}$ 倍标准误计算。各主体和风格重复出现，且每格只用一个随机种子。区间仅描述这批样本的波动，未校正多重比较，也未覆盖设备间差异。
+\newpage
+\subhead{4.3\quad 窗口决策与误差分析}
+\term{同位置决策}以位置 12（从零计数）为例，独木舟与雪豹都从位置 10 到达这里。两者的间距均为 2，训练时刻均为 599，信号权重 $a_{12}^2\simeq0.162$。将日志中尚未除以尺度和 $\sqrt{g}$ 的相对残差代入式 (8)，得到
+\begin{align}
+q_{12}^{\rm canoe}&\simeq0.838\,\frac{0.0379}{0.082\sqrt2}
++0.162\,\frac{0.1193}{0.10\sqrt2}\simeq0.410,\\
+q_{12}^{\rm leopard}&\simeq0.838\,\frac{0.1228}{0.082\sqrt2}
++0.162\,\frac{0.4638}{0.10\sqrt2}\simeq1.418 .
+\end{align}
+独木舟的分数低于 0.65，按阶段上限走三步，到位置 15。雪豹若只看噪声项，分数约为 1.06，可以走三步；加入终点变化后，分数超过 1.13，下一次前向提前到位置 14。
+\begin{center}
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{ccccc}
+DDIM 30 & DDIM 18 & DPM++ 2M & Heun 19 & CG-ASD\\
+\tableinput gallery.tex 
+\end{tabular}
+\end{center}
+\capline{图 2\quad 依次为测试集前两组及 CG-ASD 的最高 LPIPS 样本。每行共用相同的初始噪声。}
+\galleryfinding
+
+\term{误差传播}在确认草稿偏差时，网络已经在偏离参考的位置上完成前向。式 (6) 能调整潜变量，却无法补回被跳过位置上的真实预测。即使下一步缩短窗口，前面确定的空间结构也可能保留下来。
+\newpage
+\section{讨论与结论}
+\term{速度与保真度}\conclusion
+
+\term{分组误差}\tailfinding
+\begin{center}\includegraphics[width=.88\linewidth]{heat.pdf}\end{center}
+\capline{图 3\quad CG-ASD 相对 DDIM 30 的逐图 LPIPS。颜色越深，差异越大。}
+
+\term{不同指标的判断}与 DDIM 18 相比，CG-ASD 的 DINOv2 相似度提高 0.0443，BRISQUE 降低 2.08，但 PickScore 差值的 95\% 区间为 $[-0.039,0.117]$。UniPC 的 BRISQUE 最低，Heun 的 CLIP 最高，说明自然图像统计、图文匹配和参考图复现各自反映了不同性质。
+\term{仍待验证的问题}一张图的全局距离可能掩盖小物体和局部几何的错位。本实验仅覆盖单个模型、单张显卡和一种分辨率，未进行人工盲评。对新模型的迁移仍需独立验证。
+\section*{参考文献}
+{\footnotesize\linespread{1.08}\selectfont\setlength{\parskip}{1pt}
+\refitem{1}{2010.02502}{Denoising Diffusion Implicit Models. ICLR, 2021.}
+\refitem{2}{2206.00364}{Elucidating the Design Space of Diffusion-Based Generative Models. NeurIPS, 2022.}
+\refitem{3}{2206.00927}{DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps. NeurIPS, 2022.}
+\refitem{4}{2211.01095}{DPM-Solver++: Fast Solver for Guided Sampling of Diffusion Probabilistic Models. 2022.}
+\refitem{5}{2303.01469}{Consistency Models. ICML, 2023.}
+\refitem{6}{2302.04867}{UniPC: A Unified Predictor-Corrector Framework for Fast Sampling of Diffusion Models. ICCV, 2023.}
+\refitem{7}{1801.03924}{The Unreasonable Effectiveness of Deep Features as a Perceptual Metric. CVPR, 2018.}
+\refitem{8}{2103.00020}{Learning Transferable Visual Models From Natural Language Supervision. ICML, 2021.}
+
+\refitem{9}{2305.01569}{Pick-a-Pic: An Open Dataset of User Preferences for Text-to-Image Generation. NeurIPS, 2023.}
+\par\noindent\hangindent=2em [10]\enspace\href{https://doi.org/10.1109/TIP.2012.2214050}{No-Reference Image Quality Assessment in the Spatial Domain. IEEE TIP, 2012.}
+\refitem{11}{2304.07193}{DINOv2: Learning Robust Visual Features without Supervision. TMLR, 2024.}
+}

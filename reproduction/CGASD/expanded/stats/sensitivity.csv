@@ -1,0 +1,21 @@
+﻿group,excluded,kept,mean_paired_lpips_difference
+subject,a red canoe floating on a mountain lake surrounded by pines,90,-0.004988858675480717
+subject,a snow leopard resting on a rocky ledge,90,-0.005417241758873893
+subject,a crowded seaside market with striped awnings and fruit stalls,90,-0.0050556332623172134
+subject,a tiny robot watering a cactus in a blue pot,90,-0.005103223980404437
+subject,a train emerging from a tunnel in a snowy valley,90,-0.004500972606345183
+subject,a white castle above a sea of clouds,90,-0.004704432768954171
+subject,two dancers on a wooden stage beneath hanging lanterns,90,-0.004369259369559586
+subject,a stack of pancakes with blueberries and maple syrup,90,-0.004796782055766218
+subject,a sunlit library with a spiral staircase and tall arched windows,90,-0.004815659312427872
+subject,a bicycle with a basket of tulips outside a bakery,90,-0.004885481062552167
+style,natural light photograph,90,-0.004889389468977849
+style,watercolor on textured paper,90,-0.0046718467777181
+style,cinematic photograph at dusk,90,-0.005202076265898844
+style,colorful vector illustration,90,-0.004734374233521521
+style,impressionist oil painting,90,-0.00574383705906156
+style,black and white film photograph,90,-0.004637862247828808
+style,detailed graphite drawing,90,-0.005228214123700228
+style,paper cutout art,90,-0.004594343396214147
+style,miniature diorama,90,-0.004069933359925118
+style,vintage travel poster,90,-0.004865667919835282

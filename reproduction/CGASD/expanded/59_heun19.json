@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173159,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, impressionist oil painting",
+  "seconds": 1.8840663000009954,
+  "denoise_s": 1.7566692000254989,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173127,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, vintage travel poster",
+  "seconds": 1.7959218000760302,
+  "denoise_s": 1.674320499994792,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

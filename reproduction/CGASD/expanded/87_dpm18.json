@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173187,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, black and white film photograph",
+  "seconds": 1.745908800046891,
+  "denoise_s": 1.623485999996774,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

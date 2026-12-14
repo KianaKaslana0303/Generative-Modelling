@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173168,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, impressionist oil painting",
+  "seconds": 1.8827614000765607,
+  "denoise_s": 1.75086889998056,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

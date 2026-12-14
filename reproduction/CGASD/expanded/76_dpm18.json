@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173176,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, colorful vector illustration",
+  "seconds": 1.7566962001146749,
+  "denoise_s": 1.6336164999520406,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

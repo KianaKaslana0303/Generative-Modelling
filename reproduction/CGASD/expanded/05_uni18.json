@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173105,
+  "prompt": "a white castle above a sea of clouds, black and white film photograph",
+  "seconds": 1.8206060000229627,
+  "denoise_s": 1.6907027000561357,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

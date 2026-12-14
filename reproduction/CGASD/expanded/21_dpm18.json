@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173121,
+  "prompt": "a snow leopard resting on a rocky ledge, colorful vector illustration",
+  "seconds": 1.7696662999223918,
+  "denoise_s": 1.646246699965559,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

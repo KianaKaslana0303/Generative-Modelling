@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173129,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, watercolor on textured paper",
+  "seconds": 3.0616501000477,
+  "denoise_s": 2.922713299980387,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173145,
+  "prompt": "a white castle above a sea of clouds, vintage travel poster",
+  "seconds": 1.9063333999365568,
+  "denoise_s": 1.7723113999236375,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

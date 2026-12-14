@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173153,
+  "prompt": "a tiny robot watering a cactus in a blue pot, miniature diorama",
+  "seconds": 1.9684093000832945,
+  "denoise_s": 1.83599380007945,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

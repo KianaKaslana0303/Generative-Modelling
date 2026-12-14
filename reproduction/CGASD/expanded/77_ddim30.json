@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173177,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, impressionist oil painting",
+  "seconds": 2.856581100029871,
+  "denoise_s": 2.7328255999600515,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

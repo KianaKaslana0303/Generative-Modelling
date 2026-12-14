@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173156,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, watercolor on textured paper",
+  "seconds": 1.7984754000790417,
+  "denoise_s": 1.6680399000179023,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

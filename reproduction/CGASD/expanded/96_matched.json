@@ -1,0 +1,84 @@
+{
+  "method": "matched",
+  "seed": 173196,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, black and white film photograph",
+  "seconds": 1.826181299984455,
+  "denoise_s": 1.6913819999899715,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.1354941725730896,
+      "clean": 0.5302067995071411,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.19984331727027893,
+      "clean": 0.4819016456604004,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 13,
+      "noise": 0.19843433797359467,
+      "clean": 0.37651893496513367,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.1738642007112503,
+      "clean": 0.277375191450119,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.145147442817688,
+      "clean": 0.17974074184894562,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.09255194664001465,
+      "clean": 0.0988360345363617,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 23,
+      "noise": 0.128882497549057,
+      "clean": 0.10269732028245926,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.15055625140666962,
+      "clean": 0.07612541317939758,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.14774474501609802,
+      "clean": 0.04689532518386841,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

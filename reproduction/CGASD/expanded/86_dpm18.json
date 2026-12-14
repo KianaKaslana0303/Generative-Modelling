@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173186,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, impressionist oil painting",
+  "seconds": 1.9309871000004932,
+  "denoise_s": 1.796427100081928,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

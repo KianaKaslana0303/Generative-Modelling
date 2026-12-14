@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173126,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, miniature diorama",
+  "seconds": 2.9117600999306887,
+  "denoise_s": 2.7878923000534996,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

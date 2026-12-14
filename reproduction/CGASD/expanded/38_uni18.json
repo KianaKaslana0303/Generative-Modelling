@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173138,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, watercolor on textured paper",
+  "seconds": 1.874745300039649,
+  "denoise_s": 1.7438686999958009,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

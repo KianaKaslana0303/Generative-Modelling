@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173153,
+  "prompt": "a tiny robot watering a cactus in a blue pot, miniature diorama",
+  "seconds": 1.8415405000559986,
+  "denoise_s": 1.7137104000430554,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

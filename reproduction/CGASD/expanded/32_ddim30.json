@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173132,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, black and white film photograph",
+  "seconds": 2.8920742999762297,
+  "denoise_s": 2.7708282999228686,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

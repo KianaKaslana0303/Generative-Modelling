@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173108,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, miniature diorama",
+  "seconds": 1.790690700057894,
+  "denoise_s": 1.6682856999104843,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

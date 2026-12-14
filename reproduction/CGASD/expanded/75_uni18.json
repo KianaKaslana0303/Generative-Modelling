@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173175,
+  "prompt": "a white castle above a sea of clouds, cinematic photograph at dusk",
+  "seconds": 1.834980099927634,
+  "denoise_s": 1.7028443000745028,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

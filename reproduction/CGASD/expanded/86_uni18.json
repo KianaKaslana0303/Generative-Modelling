@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173186,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, impressionist oil painting",
+  "seconds": 1.9135278000030667,
+  "denoise_s": 1.7794827999314293,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

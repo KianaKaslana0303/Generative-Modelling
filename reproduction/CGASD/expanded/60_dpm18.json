@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173160,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, detailed graphite drawing",
+  "seconds": 1.815987000009045,
+  "denoise_s": 1.689578999998048,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

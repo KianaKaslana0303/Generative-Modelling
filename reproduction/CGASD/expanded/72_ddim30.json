@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173172,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, vintage travel poster",
+  "seconds": 2.963963699992746,
+  "denoise_s": 2.836772899958305,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

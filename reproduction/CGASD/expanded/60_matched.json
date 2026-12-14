@@ -1,0 +1,76 @@
+{
+  "method": "matched",
+  "seed": 173160,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, detailed graphite drawing",
+  "seconds": 1.7776566999964416,
+  "denoise_s": 1.6504532999824733,
+  "peak_MiB": 2678.36767578125,
+  "calls": 17,
+  "work": 17,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.03875596448779106,
+      "clean": 0.21578606963157654,
+      "gap": 1,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 11,
+      "noise": 0.1190219596028328,
+      "clean": 0.36666977405548096,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.11332349479198456,
+      "clean": 0.265843003988266,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.10764198005199432,
+      "clean": 0.1657859832048416,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.057551342993974686,
+      "clean": 0.082745261490345,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.08636675775051117,
+      "clean": 0.09067556262016296,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 25,
+      "noise": 0.10146993398666382,
+      "clean": 0.0732031837105751,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.17288264632225037,
+      "clean": 0.0572451576590538,
+      "gap": 3,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

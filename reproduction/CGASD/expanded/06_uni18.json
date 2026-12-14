@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173106,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, detailed graphite drawing",
+  "seconds": 1.8075453999917954,
+  "denoise_s": 1.676928799948655,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

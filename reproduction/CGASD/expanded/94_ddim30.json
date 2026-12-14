@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173194,
+  "prompt": "a train emerging from a tunnel in a snowy valley, colorful vector illustration",
+  "seconds": 2.871326900087297,
+  "denoise_s": 2.7470381000312045,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

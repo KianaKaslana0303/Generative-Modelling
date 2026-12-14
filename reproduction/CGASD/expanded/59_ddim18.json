@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173159,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, impressionist oil painting",
+  "seconds": 1.886169399949722,
+  "denoise_s": 1.757033500005491,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

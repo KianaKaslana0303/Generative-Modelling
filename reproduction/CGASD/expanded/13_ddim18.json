@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173113,
+  "prompt": "a tiny robot watering a cactus in a blue pot, impressionist oil painting",
+  "seconds": 1.892872600001283,
+  "denoise_s": 1.7664096999214962,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

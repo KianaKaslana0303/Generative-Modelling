@@ -1,0 +1,76 @@
+{
+  "method": "matched",
+  "seed": 173120,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, cinematic photograph at dusk",
+  "seconds": 1.7096544000087306,
+  "denoise_s": 1.587374099995941,
+  "peak_MiB": 2678.36767578125,
+  "calls": 17,
+  "work": 17,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.0702153742313385,
+      "clean": 0.2942827343940735,
+      "gap": 1,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 11,
+      "noise": 0.1401878148317337,
+      "clean": 0.3199619948863983,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.09390880912542343,
+      "clean": 0.16179408133029938,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.07021278142929077,
+      "clean": 0.09920619428157806,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.041606903076171875,
+      "clean": 0.058266375213861465,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.07261615991592407,
+      "clean": 0.07083678245544434,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 25,
+      "noise": 0.11085962504148483,
+      "clean": 0.06424395740032196,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.18949802219867706,
+      "clean": 0.05406295135617256,
+      "gap": 3,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

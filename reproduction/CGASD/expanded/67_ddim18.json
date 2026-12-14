@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173167,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, colorful vector illustration",
+  "seconds": 1.7920156000182033,
+  "denoise_s": 1.6664535000454634,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

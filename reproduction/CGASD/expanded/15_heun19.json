@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173115,
+  "prompt": "a white castle above a sea of clouds, detailed graphite drawing",
+  "seconds": 1.9335448000347242,
+  "denoise_s": 1.7979649999178946,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

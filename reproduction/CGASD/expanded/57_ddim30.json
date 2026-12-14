@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173157,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, cinematic photograph at dusk",
+  "seconds": 2.8801252000266686,
+  "denoise_s": 2.754545500036329,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

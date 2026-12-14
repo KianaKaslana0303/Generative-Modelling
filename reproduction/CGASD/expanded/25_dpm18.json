@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173125,
+  "prompt": "a white castle above a sea of clouds, paper cutout art",
+  "seconds": 1.8443198999157175,
+  "denoise_s": 1.714426500024274,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

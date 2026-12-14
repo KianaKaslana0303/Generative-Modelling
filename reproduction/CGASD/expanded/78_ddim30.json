@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173178,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, black and white film photograph",
+  "seconds": 2.8777542000170797,
+  "denoise_s": 2.7537723999703303,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

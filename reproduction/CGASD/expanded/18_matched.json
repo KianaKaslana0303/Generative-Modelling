@@ -1,0 +1,92 @@
+{
+  "method": "matched",
+  "seed": 173118,
+  "prompt": "a sunlit library with a spiral staircase and tall arched windows, vintage travel poster",
+  "seconds": 1.9145949999801815,
+  "denoise_s": 1.7866176000097767,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.11948049813508987,
+      "clean": 0.6823700666427612,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.2555980086326599,
+      "clean": 0.7247918844223022,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 12,
+      "noise": 0.24594679474830627,
+      "clean": 0.5164359211921692,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 15,
+      "noise": 0.19560407102108002,
+      "clean": 0.30472108721733093,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.11722797155380249,
+      "clean": 0.18344640731811523,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.1030530035495758,
+      "clean": 0.13163597881793976,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 21,
+      "noise": 0.09863302856683731,
+      "clean": 0.09439419209957123,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 24,
+      "noise": 0.11698757112026215,
+      "clean": 0.08975403755903244,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.10145973414182663,
+      "clean": 0.0553116649389267,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.1421295702457428,
+      "clean": 0.045972444117069244,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

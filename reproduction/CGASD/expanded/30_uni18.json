@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173130,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, colorful vector illustration",
+  "seconds": 1.8547541999723762,
+  "denoise_s": 1.7276035000104457,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

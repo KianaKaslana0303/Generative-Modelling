@@ -1,0 +1,84 @@
+{
+  "method": "matched",
+  "seed": 173102,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, cinematic photograph at dusk",
+  "seconds": 1.7851040998939425,
+  "denoise_s": 1.6576322000473738,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.035981129854917526,
+      "clean": 0.1883179247379303,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.08175893872976303,
+      "clean": 0.31273186206817627,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 13,
+      "noise": 0.14260298013687134,
+      "clean": 0.3278663456439972,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.15357819199562073,
+      "clean": 0.2618766725063324,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.13336129486560822,
+      "clean": 0.1610194742679596,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.10098423063755035,
+      "clean": 0.10767197608947754,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 23,
+      "noise": 0.15515777468681335,
+      "clean": 0.1119743138551712,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.1891855150461197,
+      "clean": 0.08318895846605301,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.1738532930612564,
+      "clean": 0.04651536047458649,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

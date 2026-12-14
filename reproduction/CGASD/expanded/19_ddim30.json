@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173119,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, natural light photograph",
+  "seconds": 2.858502500108443,
+  "denoise_s": 2.7325845999876037,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

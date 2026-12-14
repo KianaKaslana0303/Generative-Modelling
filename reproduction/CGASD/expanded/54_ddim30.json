@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173154,
+  "prompt": "a train emerging from a tunnel in a snowy valley, vintage travel poster",
+  "seconds": 2.965554099995643,
+  "denoise_s": 2.8358226999407634,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173134,
+  "prompt": "a train emerging from a tunnel in a snowy valley, paper cutout art",
+  "seconds": 2.831302299979143,
+  "denoise_s": 2.7097452000016347,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

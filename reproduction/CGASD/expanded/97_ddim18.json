@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173197,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, detailed graphite drawing",
+  "seconds": 1.8638825999805704,
+  "denoise_s": 1.7364643999608234,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

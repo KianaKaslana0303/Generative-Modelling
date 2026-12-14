@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173126,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, miniature diorama",
+  "seconds": 1.8685317999916151,
+  "denoise_s": 1.7413684000493959,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173163,
+  "prompt": "a tiny robot watering a cactus in a blue pot, vintage travel poster",
+  "seconds": 1.8222947000758722,
+  "denoise_s": 1.6972013999475166,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

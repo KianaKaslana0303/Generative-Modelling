@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173113,
+  "prompt": "a tiny robot watering a cactus in a blue pot, impressionist oil painting",
+  "seconds": 1.8643597000045702,
+  "denoise_s": 1.739993599941954,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

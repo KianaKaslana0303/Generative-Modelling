@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173111,
+  "prompt": "a snow leopard resting on a rocky ledge, cinematic photograph at dusk",
+  "seconds": 1.7599283000454307,
+  "denoise_s": 1.635142600047402,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

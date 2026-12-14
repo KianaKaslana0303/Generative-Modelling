@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173111,
+  "prompt": "a snow leopard resting on a rocky ledge, cinematic photograph at dusk",
+  "seconds": 1.8529227999970317,
+  "denoise_s": 1.7303016999503598,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

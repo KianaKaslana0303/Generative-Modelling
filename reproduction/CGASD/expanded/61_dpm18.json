@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173161,
+  "prompt": "a snow leopard resting on a rocky ledge, paper cutout art",
+  "seconds": 1.897601299919188,
+  "denoise_s": 1.7694519000360742,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

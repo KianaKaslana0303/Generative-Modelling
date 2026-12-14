@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173125,
+  "prompt": "a white castle above a sea of clouds, paper cutout art",
+  "seconds": 1.8016897999914363,
+  "denoise_s": 1.6715965000912547,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

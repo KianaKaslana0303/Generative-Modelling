@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173160,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, detailed graphite drawing",
+  "seconds": 2.8960658999858424,
+  "denoise_s": 2.7698169000213966,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

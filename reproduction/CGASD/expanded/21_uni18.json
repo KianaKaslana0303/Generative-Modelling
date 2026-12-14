@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173121,
+  "prompt": "a snow leopard resting on a rocky ledge, colorful vector illustration",
+  "seconds": 1.7750231000827625,
+  "denoise_s": 1.6524827999528497,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173149,
+  "prompt": "a bicycle with a basket of tulips outside a bakery, colorful vector illustration",
+  "seconds": 2.843548299977556,
+  "denoise_s": 2.7231350999791175,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

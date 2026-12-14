@@ -1,0 +1,92 @@
+{
+  "method": "matched",
+  "seed": 173156,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, watercolor on textured paper",
+  "seconds": 1.869287500041537,
+  "denoise_s": 1.7440906000556424,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.0704626515507698,
+      "clean": 0.4092121422290802,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.1260334551334381,
+      "clean": 0.5339596271514893,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 12,
+      "noise": 0.15459147095680237,
+      "clean": 0.4778159260749817,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 15,
+      "noise": 0.21826109290122986,
+      "clean": 0.4225909113883972,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.1940964162349701,
+      "clean": 0.3303256332874298,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.20150558650493622,
+      "clean": 0.2382160723209381,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 21,
+      "noise": 0.15995556116104126,
+      "clean": 0.14698871970176697,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 24,
+      "noise": 0.1584036946296692,
+      "clean": 0.10505015403032303,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.09920766204595566,
+      "clean": 0.05809317156672478,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.15081413090229034,
+      "clean": 0.05261319503188133,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

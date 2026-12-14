@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173136,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, vintage travel poster",
+  "seconds": 2.945458000060171,
+  "denoise_s": 2.8161137000424787,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

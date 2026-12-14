@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173166,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, cinematic photograph at dusk",
+  "seconds": 2.89098120003473,
+  "denoise_s": 2.7670932000037283,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

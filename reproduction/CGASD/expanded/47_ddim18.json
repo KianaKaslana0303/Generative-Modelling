@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173147,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, watercolor on textured paper",
+  "seconds": 1.8791659000562504,
+  "denoise_s": 1.7473144000396132,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

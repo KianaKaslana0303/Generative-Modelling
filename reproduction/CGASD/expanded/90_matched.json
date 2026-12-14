@@ -1,0 +1,84 @@
+{
+  "method": "matched",
+  "seed": 173190,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, vintage travel poster",
+  "seconds": 1.7356019000289962,
+  "denoise_s": 1.6115191000280902,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.0793711468577385,
+      "clean": 0.39231058955192566,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.21517524123191833,
+      "clean": 0.6386643648147583,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 13,
+      "noise": 0.26519662141799927,
+      "clean": 0.47364503145217896,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.1705474555492401,
+      "clean": 0.2480304092168808,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.09995558857917786,
+      "clean": 0.1462353765964508,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.0929533988237381,
+      "clean": 0.10984223335981369,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 23,
+      "noise": 0.12997226417064667,
+      "clean": 0.10644783824682236,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.14708299934864044,
+      "clean": 0.07799901068210602,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.13877461850643158,
+      "clean": 0.04517922177910805,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

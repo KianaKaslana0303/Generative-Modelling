@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173162,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, miniature diorama",
+  "seconds": 3.1012576000066474,
+  "denoise_s": 2.966838400112465,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

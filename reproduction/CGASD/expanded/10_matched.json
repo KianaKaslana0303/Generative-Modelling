@@ -1,0 +1,76 @@
+{
+  "method": "matched",
+  "seed": 173110,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, watercolor on textured paper",
+  "seconds": 1.6861041000811383,
+  "denoise_s": 1.5561685001011938,
+  "peak_MiB": 2678.36767578125,
+  "calls": 17,
+  "work": 17,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.026142597198486328,
+      "clean": 0.1254473775625229,
+      "gap": 1,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 11,
+      "noise": 0.07225598394870758,
+      "clean": 0.21149498224258423,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.05667881667613983,
+      "clean": 0.13169437646865845,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.05550581216812134,
+      "clean": 0.09794266521930695,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.05505349487066269,
+      "clean": 0.07639159262180328,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.09257233887910843,
+      "clean": 0.08514468371868134,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 25,
+      "noise": 0.11978995054960251,
+      "clean": 0.07379646599292755,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.2198190987110138,
+      "clean": 0.06366235017776489,
+      "gap": 3,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

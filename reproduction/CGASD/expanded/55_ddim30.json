@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173155,
+  "prompt": "a white castle above a sea of clouds, natural light photograph",
+  "seconds": 2.9461495000869036,
+  "denoise_s": 2.819413499906659,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

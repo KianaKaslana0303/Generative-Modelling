@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173185,
+  "prompt": "a white castle above a sea of clouds, colorful vector illustration",
+  "seconds": 1.8082359998952597,
+  "denoise_s": 1.6777442999882624,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

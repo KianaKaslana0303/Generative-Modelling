@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173126,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, miniature diorama",
+  "seconds": 1.9507047000806779,
+  "denoise_s": 1.8111861000070348,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

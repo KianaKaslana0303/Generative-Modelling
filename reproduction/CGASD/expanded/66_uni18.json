@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173166,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, cinematic photograph at dusk",
+  "seconds": 1.7768693000543863,
+  "denoise_s": 1.6531537000555545,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

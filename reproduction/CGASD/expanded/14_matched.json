@@ -1,0 +1,84 @@
+{
+  "method": "matched",
+  "seed": 173114,
+  "prompt": "a train emerging from a tunnel in a snowy valley, black and white film photograph",
+  "seconds": 1.846241099992767,
+  "denoise_s": 1.7203464000485837,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.09991713613271713,
+      "clean": 0.46499645709991455,
+      "gap": 1,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 10,
+      "noise": 0.12082463502883911,
+      "clean": 0.3875662386417389,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 13,
+      "noise": 0.17893557250499725,
+      "clean": 0.41710031032562256,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 16,
+      "noise": 0.17626716196537018,
+      "clean": 0.2573777735233307,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 18,
+      "noise": 0.0931357592344284,
+      "clean": 0.12918201088905334,
+      "gap": 2,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 20,
+      "noise": 0.12157846242189407,
+      "clean": 0.14828111231327057,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 23,
+      "noise": 0.22753603756427765,
+      "clean": 0.14215512573719025,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 26,
+      "noise": 0.2196066677570343,
+      "clean": 0.09505672007799149,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.2047470211982727,
+      "clean": 0.05402637645602226,
+      "gap": 2,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

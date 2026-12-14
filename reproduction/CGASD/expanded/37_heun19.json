@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173137,
+  "prompt": "a stack of pancakes with blueberries and maple syrup, natural light photograph",
+  "seconds": 1.8691831999458373,
+  "denoise_s": 1.7415384000632912,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

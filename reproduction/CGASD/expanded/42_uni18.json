@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173142,
+  "prompt": "a crowded seaside market with striped awnings and fruit stalls, detailed graphite drawing",
+  "seconds": 1.8901857999153435,
+  "denoise_s": 1.7597816999768838,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

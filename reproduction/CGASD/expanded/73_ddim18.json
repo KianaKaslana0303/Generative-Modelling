@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173173,
+  "prompt": "a tiny robot watering a cactus in a blue pot, natural light photograph",
+  "seconds": 1.850864499923773,
+  "denoise_s": 1.7189551999326795,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173134,
+  "prompt": "a train emerging from a tunnel in a snowy valley, paper cutout art",
+  "seconds": 1.8090772000141442,
+  "denoise_s": 1.6844981999602169,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173115,
+  "prompt": "a white castle above a sea of clouds, detailed graphite drawing",
+  "seconds": 1.816813200013712,
+  "denoise_s": 1.6842911000130698,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,76 @@
+{
+  "method": "matched",
+  "seed": 173150,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, black and white film photograph",
+  "seconds": 1.6287461000028998,
+  "denoise_s": 1.50794170005247,
+  "peak_MiB": 2678.36767578125,
+  "calls": 17,
+  "work": 17,
+  "events": [
+    {
+      "pos": 8,
+      "noise": 0.02403252013027668,
+      "clean": 0.12090538442134857,
+      "gap": 1,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 11,
+      "noise": 0.08314334601163864,
+      "clean": 0.2903285622596741,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 14,
+      "noise": 0.13197509944438934,
+      "clean": 0.2667260766029358,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 17,
+      "noise": 0.08027733862400055,
+      "clean": 0.10494314134120941,
+      "gap": 3,
+      "stride": 2,
+      "risk": 0.0
+    },
+    {
+      "pos": 19,
+      "noise": 0.037199314683675766,
+      "clean": 0.06065124273300171,
+      "gap": 2,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 22,
+      "noise": 0.06340806186199188,
+      "clean": 0.07307369261980057,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 25,
+      "noise": 0.08619169890880585,
+      "clean": 0.06249317526817322,
+      "gap": 3,
+      "stride": 3,
+      "risk": 0.0
+    },
+    {
+      "pos": 28,
+      "noise": 0.1619148552417755,
+      "clean": 0.05533015355467796,
+      "gap": 3,
+      "stride": 1,
+      "risk": 0.0
+    }
+  ]
+}

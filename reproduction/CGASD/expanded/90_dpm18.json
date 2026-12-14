@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173190,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, vintage travel poster",
+  "seconds": 1.753110499936156,
+  "denoise_s": 1.631868700031191,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

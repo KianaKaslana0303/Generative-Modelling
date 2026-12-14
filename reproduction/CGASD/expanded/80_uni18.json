@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173180,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, miniature diorama",
+  "seconds": 1.7579403999261558,
+  "denoise_s": 1.6372275000903755,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

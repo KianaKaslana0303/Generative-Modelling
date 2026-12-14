@@ -1,0 +1,11 @@
+{
+  "method": "ddim18",
+  "seed": 173195,
+  "prompt": "a white castle above a sea of clouds, impressionist oil painting",
+  "seconds": 1.839665500097908,
+  "denoise_s": 1.6988711000885814,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

@@ -1,0 +1,11 @@
+{
+  "method": "heun19",
+  "seed": 173160,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, detailed graphite drawing",
+  "seconds": 1.880187499918975,
+  "denoise_s": 1.7547911999281496,
+  "peak_MiB": 2678.36767578125,
+  "calls": 19,
+  "work": 19,
+  "events": []
+}

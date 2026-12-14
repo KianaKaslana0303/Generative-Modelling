@@ -1,0 +1,11 @@
+{
+  "method": "uni18",
+  "seed": 173136,
+  "prompt": "two dancers on a wooden stage beneath hanging lanterns, vintage travel poster",
+  "seconds": 1.8327728000003844,
+  "denoise_s": 1.706936000031419,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}

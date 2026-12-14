@@ -1,0 +1,90 @@
+\documentclass[a4paper,11pt,fontset=windows]{ctexart}
+\usepackage[left=19mm,right=19mm,top=10mm,bottom=28mm,footskip=7mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={一致性引导的自适应投机扩散采样},pdfauthor={},pdfcreator={},pdfproducer={}}
+\definecolor{wine}{HTML}{A82B40}
+\setmainfont{Latin Modern Roman}
+\ctexset{section={format=\large\bfseries\color{wine},number=\arabic{section},aftername={.\enspace},indent=20pt,beforeskip=10pt,afterskip=5pt}}
+\pagestyle{plain}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{3pt}
+\linespread{1.20}
+\raggedbottom
+\newcommand{\term}[1]{\textbf{#1}\quad}
+\newcommand{\capline}[1]{\par{\small\centering #1\par}}
+\newcommand{\photo}[2]{\includegraphics[width=#1\linewidth]{CGASD/expanded/#2.png}}
+\newcommand{\refitem}[3]{\par\noindent\hangindent=2em [#1]\enspace\href{https://arxiv.org/abs/#2}{#3}\par}
+\makeatletter\let\tableinput\@@input\makeatother\input{numbers.tex}
+
+\newcommand{\subhead}[1]{\par\smallskip\noindent{\color{wine}\bfseries #1}\par\nobreak}
+\begin{document}
+\vspace*{-34pt}\begin{center}
+{\zihao{3}\bfseries 一致性引导的自适应投机扩散采样\par}
+\end{center}
+\begingroup\small
+\noindent\textbf{摘要}\quad 在文生图预览中，减少去噪调用既要降低时延，也要尽量保留给定随机种子下的构图。本文提出一致性引导的自适应投机扩散采样（CG-ASD）。该方法根据历史噪声预测起草跨步方向，在下一次网络前向时校正偏差，并利用噪声残差与干净潜变量估计的变化调节跨度。在 Stable Diffusion 1.5 的 100 组配对输入上，平均网络调用数从 30 降至 18.85，端到端加速 1.58 倍。以 30 步 DDIM 为参考，逐图匹配调用次数后，自适应策略将固定网格的平均 LPIPS 从 0.0477 降至 0.0428，配对差值的描述性 95\% 区间为 $[-0.0071,-0.0026]$。两种策略的 PickScore 差值区间包含零。结果支持自适应选点改善参考图复现，尚不足以推断人类偏好提升。
+\par\smallskip\noindent\textbf{关键词}\quad 扩散模型；推理加速；自适应步长；预测校正；图像保真度
+\par\endgroup
+\section{引言}
+在固定提示词与初始噪声的条件下，确定性采样器可用于比较局部提示词修改的效果。如果快速预览改变了主体位置或物体轮廓，用户就难以分辨差异来自提示词还是采样器。为此，本文研究一个有明确参考输出的任务：在有限的网络前向预算内复现 30 步 DDIM [1] 的结果。
+
+设输入 $u_k=(c_k,z_k)$ 包含提示词与初始噪声，$I_\pi(u_k)$ 和 $N_\pi(u_k)$ 分别表示策略 $\pi$ 的解码图像与网络调用数。以 $I_{30}$ 为参考，定义平均预算 $B$ 下的经验目标
+\begin{equation}
+\min_\pi\ \frac1n\sum_{k=1}^n\mathrm{LPIPS}\big(I_\pi(u_k),I_{30}(u_k)\big)
+\quad\text{s.t.}\quad \frac1n\sum_{k=1}^n N_\pi(u_k)\le B .
+\end{equation}
+本文以经验规则近似这一目标，事后报告实际预算。研究关注两个问题：相对于直接减步和高阶求解器，CG-ASD 的速度与复现误差如何变化？保持每张图的计算次数、外推和校正公式相同时，按内容选择采样位置是否仍有收益？独立质量指标用于检验复现优势能否延伸到生成质量。
+\section{相关工作}
+\term{确定性采样与高阶求解}沿去噪方向对位置编号。设 $a_i^2+s_i^2=1$，$a_i$ 和 $s_i$ 分别为信号幅度与噪声标准差，$f_i$ 表示引导后的噪声预测。DDIM 的干净潜变量估计 $C_i$ 及确定性更新为
+\begin{equation}
+C_i=(x_i-s_i f_i)/a_i,\qquad x_j=a_j C_i+s_j f_i,\qquad j>i .
+\end{equation}
+采用 EDM [2] 的噪声坐标 $y_i=x_i/a_i,\ r_i=s_i/a_i$，代入式 (2) 得
+\begin{equation}
+y_j=y_i+(r_j-r_i)f_i .
+\end{equation}
+将区间内方向冻结为 $f_i$ 相当于一步 Euler 积分。Heun 用预测终点处的斜率修正起点方向。DPM-Solver [3] 解析处理线性项，DPM-Solver++ 2M [4] 复用过去的数据预测，降低高阶更新的额外计算成本。
+
+\term{一致性与延迟校正}一致性模型 [5] 学习将同一概率流轨迹上的点映射至共同终点。本文直接使用预训练网络的 $C_i$ 变化作为代理信号，无需蒸馏。UniPC [6] 复用下一次前向校正上一次预测。CG-ASD 进一步将预测残差用于下一窗口的调度。本文的投机更新允许近似误差，未引入保证目标分布不变的接受拒绝步骤。
+\newpage
+\section{算法}
+\term{记号与执行顺序}在 30 点网格上，位置 $i$ 对应训练时刻 $t_i=\mathrm{round}(999(1-i/30))$。每次前向先以无条件预测 $f_i^u$ 和条件预测 $f_i^c$ 计算
+\begin{equation}
+f_i=f_i^u+7.5(f_i^c-f_i^u),\qquad i\in\{0,\ldots,29\}.
+\end{equation}
+用校正前的 $x_i$ 计算 $C_i$。中段先按式 (8)、(9) 选择跨度，再按式 (5) 起草方向，按式 (6)、(7) 校正当前状态并推进。下文先定义草稿和校正量，再说明决策规则。
+\term{起草未来方向}设上一次调用位于 $p$，本次位于 $i$，间距为 $g=i-p$。先用一次 U-Net 前向得到 $f_i$，并由式 (2) 计算 $C_i$。若下一段跨度为 $h$，用网格位置上的割线斜率 $d_i$ 同时估计该段的平均方向 $G_i$ 和下次调用时应观察到的方向 $\widehat f_{i+h}$：
+\begin{equation}
+d_i=\frac{f_i-f_p}{g},\quad
+G_i=f_i+0.18(h-1)d_i,\quad
+\widehat f_{i+h}=\begin{cases}
+f_i+0.36h d_i,&h>1,\\ f_i,&h=1 .
+\end{cases}
+\end{equation}
+若把 $f_{i+k}$ 近似为 $f_i+0.36k d_i$，对 $k=0,\ldots,h-1$ 取算术平均即得 $G_i$。实际网格在 $r$ 上并不等距，这一平均是近似。系数 0.36 用于抑制长距离外推造成的偏移。
+ 
+\term{延迟校正}若上一段跳过了中间位置，即 $g>1$，则已有一份对当前位置的预测 $\widehat f_i$。真实前向与草稿的差异提供了校正信号。先校正潜变量，再按式 (3) 跨步：
+\begin{align}
+\widetilde x_i&=x_i+0.16\,a_i(r_i-r_{p+1})(f_i-\widehat f_i),\\
+x_{i+h}&=a_{i+h}\left[\widetilde x_i/a_i+(r_{i+h}-r_i)G_i\right].
+\end{align}
+$g=1$ 时取 $\widetilde x_i=x_i$。由于第一小步已有真实起点方向，校正涵盖的范围从 $p+1$ 开始。更新继续沿用校正前算出的 $f_i$，无需再调用一次网络。系数 0.16 与 0.36 均为固定的经验参数。
+
+\term{两种误差}仅看噪声预测可能漏掉终点的变化。Consistency Models [5] 希望同一条轨迹上的状态映射到相同终点。受此启发，本文用相邻的 $C_i$ 与 $C_p$ 估计终点漂移。SD 的单次去噪估计并不保证满足该一致性条件。令 $m$ 为张量元素的均方根，$\delta=10^{-7}$，定义
+\begin{equation}
+N_i=\frac{m(f_i-\widehat f_i)}{0.082\sqrt g\,[m(f_i)+\delta]},\quad
+X_i=\frac{m(C_i-C_p)}{0.10\sqrt g\,[m(C_p)+\delta]},\quad
+q_i=(1-a_i^2)N_i+a_i^2 X_i .
+\end{equation}
+两个尺度沿用六条开发轨迹的经验值。高噪声阶段 $a_i$ 小，式 (2) 会放大预测误差，因此降低 $X_i$ 的权重。随着信号恢复，终点变化对决策的影响增加。引入风险倍率 $\gamma$（默认 1），由下式决定候选跨度：
+\begin{equation}
+\boxed{h_i=1+\mathbf{1}_{\gamma q_i<2.20}+\mathbf{1}_{\gamma q_i<1.13}+\mathbf{1}_{\gamma q_i<0.65}.}
+\end{equation}
+\term{边界处理}位置 0 至 7 逐步前进，以最近一次预测作为初始草稿。位置 8 至 11 至多走两步，12 至 14 至多走三步，之后至多走四步，且不得越过 28。位置 28 仍校正上一段，随后走至 29，最后输出 $C_{29}$ 交给 VAE 解码。这样，最后一次跨步也能得到验证。
+
+\term{计算开销}每段只需要一次真实前向，额外保存上一预测、终点估计和草稿，存储量随潜变量维数线性增长。两项残差可以在 GPU 上同时求出，再将两个标量传回 CPU 决策。这次同步也会消耗时间，所以实际加速比应按端到端耗时计算。
+
+\newpage
+\input{results.tex}
+\end{document}

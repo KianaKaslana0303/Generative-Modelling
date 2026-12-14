@@ -1,0 +1,11 @@
+{
+  "method": "ddim30",
+  "seed": 173140,
+  "prompt": "a red canoe floating on a mountain lake surrounded by pines, impressionist oil painting",
+  "seconds": 2.931635900051333,
+  "denoise_s": 2.804175699944608,
+  "peak_MiB": 2678.36767578125,
+  "calls": 30,
+  "work": 30,
+  "events": []
+}

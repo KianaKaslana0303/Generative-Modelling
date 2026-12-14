@@ -1,0 +1,11 @@
+{
+  "method": "dpm18",
+  "seed": 173144,
+  "prompt": "a train emerging from a tunnel in a snowy valley, miniature diorama",
+  "seconds": 1.9422975999768823,
+  "denoise_s": 1.8054646000964567,
+  "peak_MiB": 2678.36767578125,
+  "calls": 18,
+  "work": 18,
+  "events": []
+}
